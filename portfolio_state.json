@@ -5,13 +5,13 @@
     "SAN.PA": {
       "shares": 31.537,
       "avg_price": 73.96,
-      "last_price": 98.96,
-      "market_value": 3120.9,
-      "pnl": 788.42,
+      "last_price": 98.67,
+      "market_value": 3111.76,
+      "pnl": 779.28,
       "opened": "2026-10-22T14:17:41Z"
     }
   },
-  "equity": 10620.47,
+  "equity": 10611.33,
   "trades": [
     {
       "timestamp": "2026-09-25T07:30:57Z",
@@ -1132,114 +1132,119 @@
       "timestamp": "2026-12-01T09:17:50Z",
       "equity": 10620.47,
       "cash": 7499.57
+    },
+    {
+      "timestamp": "2026-12-01T11:17:54Z",
+      "equity": 10611.33,
+      "cash": 7499.57
     }
   ],
-  "updated": "2026-12-01T09:17:50Z",
+  "updated": "2026-12-01T11:17:54Z",
   "market_source": "yfinance",
   "decision_engine": "gemini-4-hydrogen",
   "last_decisions": {
-    "timestamp": "2026-12-01T09:17:50Z",
-    "strategy": "Maintain current exposure to SAN.PA while keeping remaining cash in reserve until another ticker establishes a confirmed uptrend with RSI14 above 55 above MA20.",
-    "risk_check": "Cash reserve sits at 70.6% of equity with no new entries; note that existing SAN.PA appreciation puts its current weight near 29.4%, so no additional capital should be added.",
+    "timestamp": "2026-12-01T11:17:54Z",
+    "strategy": "Maintain defensive cash reserves while riding the ongoing uptrend in the existing SAN.PA position, as no flat tickers meet the RSI > 55 strong uptrend entry criteria.",
+    "risk_check": "Cash sits at 70.68% of equity providing ample liquidity; SAN.PA is currently ~29.3% of equity due to price appreciation, so no additional exposure is added and concentration should be monitored.",
     "decisions": [
       {
         "ticker": "CAC.PA",
         "action": "HOLD",
         "confidence": 0.75,
-        "reason": "RSI14 at 45.98 indicates range-bound momentum near the 20-day moving average, warranting staying flat.",
+        "reason": "Price is slightly above MA20 with positive daily return, but RSI14 at 43.24 lacks strong uptrend confirmation.",
         "max_position_pct": 0
       },
       {
         "ticker": "MC.PA",
         "action": "HOLD",
-        "confidence": 0.78,
-        "reason": "Price remains below both MA20 and MA200 with a neutral RSI14 of 45.4, lacking a confirmed uptrend to enter.",
+        "confidence": 0.8,
+        "reason": "Trading just below MA20 with RSI14 at 46.14, indicating range-bound consolidation.",
         "max_position_pct": 0
       },
       {
         "ticker": "TTE.PA",
         "action": "HOLD",
-        "confidence": 0.74,
-        "reason": "Trading right at its MA20 and MA50 with RSI14 at 51.2 and negative 1-month return, signaling consolidation.",
+        "confidence": 0.78,
+        "reason": "RSI14 at 52.38 is in the neutral range near MA20 despite a positive daily return.",
         "max_position_pct": 0
       },
       {
         "ticker": "AIR.PA",
         "action": "HOLD",
         "confidence": 0.82,
-        "reason": "Bearish setup with price below MA20 and weak RSI14 at 30.75, so staying flat avoids catching a falling knife.",
+        "reason": "Price remains below MA20 with weak RSI14 at 31.86, offering no buy setup.",
         "max_position_pct": 0
       },
       {
         "ticker": "OR.PA",
         "action": "HOLD",
-        "confidence": 0.72,
-        "reason": "RSI14 is neutral at 48.36 and 1-day return is negative near MA20, failing strong uptrend entry criteria.",
+        "confidence": 0.85,
+        "reason": "Price sits right on MA20 with neutral RSI14 at 48.30 and slightly negative daily return.",
         "max_position_pct": 0
       },
       {
         "ticker": "BNP.PA",
         "action": "HOLD",
-        "confidence": 0.7,
-        "reason": "Despite a positive 1-day bounce above MA20, RSI14 at 41.32 remains below the 55 threshold needed for a buy.",
+        "confidence": 0.72,
+        "reason": "Although price edged above MA20 with positive daily momentum, RSI14 at 40.95 is below the uptrend threshold.",
         "max_position_pct": 0
       },
       {
         "ticker": "SAN.PA",
         "action": "HOLD",
         "confidence": 0.88,
-        "reason": "Already held in a strong uptrend above all major moving averages with positive daily momentum and RSI14 at 75.17.",
+        "reason": "Existing position remains in a strong uptrend above all moving averages with positive daily return and RSI14 at 74.88.",
         "max_position_pct": 25
       },
       {
         "ticker": "SU.PA",
         "action": "HOLD",
-        "confidence": 0.84,
-        "reason": "Remains in a broader downtrend below MA20, MA50, and MA200 with a weak RSI14 of 37.91.",
+        "confidence": 0.8,
+        "reason": "Price is below MA20, MA50, and MA200 with RSI14 at 40.02, warranting staying flat.",
         "max_position_pct": 0
       }
     ]
   },
   "prices": {
     "CAC.PA": {
-      "last": 83.21,
-      "ret1d": 0.447,
-      "rsi14": 45.98
+      "last": 83.24,
+      "ret1d": 0.471,
+      "rsi14": 43.24
     },
     "MC.PA": {
-      "last": 391.5,
-      "ret1d": 0.32,
-      "rsi14": 45.4
+      "last": 392.4,
+      "ret1d": 0.551,
+      "rsi14": 46.14
     },
     "TTE.PA": {
-      "last": 79.62,
-      "ret1d": 0.607,
-      "rsi14": 51.2
+      "last": 79.88,
+      "ret1d": 0.935,
+      "rsi14": 52.38
     },
     "AIR.PA": {
-      "last": 194.58,
-      "ret1d": 0.537,
-      "rsi14": 30.75
+      "last": 195.26,
+      "ret1d": 0.889,
+      "rsi14": 31.86
     },
     "OR.PA": {
-      "last": 445.5,
-      "ret1d": -0.134,
-      "rsi14": 48.36
+      "last": 445.45,
+      "ret1d": -0.146,
+      "rsi14": 48.3
     },
     "BNP.PA": {
-      "last": 92.78,
-      "ret1d": 1.577,
-      "rsi14": 41.32
+      "last": 92.67,
+      "ret1d": 1.456,
+      "rsi14": 40.95
     },
     "SAN.PA": {
-      "last": 98.96,
-      "ret1d": 1.031,
-      "rsi14": 75.17
+      "last": 98.67,
+      "ret1d": 0.735,
+      "rsi14": 74.88
     },
     "SU.PA": {
-      "last": 227.35,
-      "ret1d": 0.888,
-      "rsi14": 37.91
+      "last": 229.55,
+      "ret1d": 1.864,
+      "rsi14": 40.02
     }
   }
 }
