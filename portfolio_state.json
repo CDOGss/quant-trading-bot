@@ -5,45 +5,45 @@
     "SAN.PA": {
       "shares": 31.537,
       "avg_price": 73.96,
-      "last_price": 98.27,
-      "market_value": 3099.14,
-      "pnl": 766.66,
+      "last_price": 98.15,
+      "market_value": 3095.36,
+      "pnl": 762.88,
       "opened": "2026-10-22T14:17:41Z"
     },
     "TTE.PA": {
       "shares": 26.458,
       "avg_price": 80.51,
-      "last_price": 80.21,
-      "market_value": 2122.2,
-      "pnl": -7.94,
+      "last_price": 80.52,
+      "market_value": 2130.4,
+      "pnl": 0.26,
       "opened": "2026-12-01T15:18:00Z"
     },
     "OR.PA": {
       "shares": 4.728,
       "avg_price": 451.7,
-      "last_price": 463.65,
-      "market_value": 2192.14,
-      "pnl": 56.5,
+      "last_price": 463.1,
+      "market_value": 2189.54,
+      "pnl": 53.9,
       "opened": "2026-12-02T09:17:53Z"
     },
     "CAC.PA": {
       "shares": 31.543,
       "avg_price": 84.89,
-      "last_price": 82.42,
-      "market_value": 2599.77,
-      "pnl": -77.91,
+      "last_price": 82.39,
+      "market_value": 2598.83,
+      "pnl": -78.86,
       "opened": "2026-12-07T09:17:46Z"
     },
     "MC.PA": {
       "shares": 1.396,
       "avg_price": 398.15,
-      "last_price": 393.95,
-      "market_value": 549.95,
-      "pnl": -5.86,
+      "last_price": 391.8,
+      "market_value": 546.95,
+      "pnl": -8.86,
       "opened": "2026-12-07T11:17:36Z"
     }
   },
-  "equity": 10563.49,
+  "equity": 10561.37,
   "trades": [
     {
       "timestamp": "2026-09-25T07:30:57Z",
@@ -1349,13 +1349,18 @@
       "timestamp": "2026-12-10T11:17:34Z",
       "equity": 10563.49,
       "cash": 0.29
+    },
+    {
+      "timestamp": "2026-12-10T13:17:37Z",
+      "equity": 10561.37,
+      "cash": 0.29
     }
   ],
-  "updated": "2026-12-10T11:17:34Z",
+  "updated": "2026-12-10T13:17:37Z",
   "market_source": "yfinance",
   "decision_engine": "rules (gemini error)",
   "last_decisions": {
-    "timestamp": "2026-12-10T11:17:34Z",
+    "timestamp": "2026-12-10T13:17:37Z",
     "strategy": "Rule-based trend following (RSI14 + MA20)",
     "risk_check": "Max 25% of equity per position",
     "decisions": [
@@ -1363,100 +1368,100 @@
         "ticker": "CAC.PA",
         "action": "HOLD",
         "confidence": 0.5,
-        "reason": "No clear signal (RSI14 78.9)",
+        "reason": "No clear signal (RSI14 78.58)",
         "max_position_pct": 25
       },
       {
         "ticker": "MC.PA",
         "action": "HOLD",
         "confidence": 0.5,
-        "reason": "No clear signal (RSI14 65.41)",
+        "reason": "No clear signal (RSI14 63.0)",
         "max_position_pct": 25
       },
       {
         "ticker": "TTE.PA",
         "action": "HOLD",
         "confidence": 0.5,
-        "reason": "No clear signal (RSI14 59.94)",
+        "reason": "No clear signal (RSI14 61.83)",
         "max_position_pct": 25
       },
       {
         "ticker": "AIR.PA",
         "action": "BUY",
-        "confidence": 0.67,
-        "reason": "Uptrend: RSI14 63.34 > 55, price above MA20, +0.347% today",
+        "confidence": 0.66,
+        "reason": "Uptrend: RSI14 63.18 > 55, price above MA20, +0.248% today",
         "max_position_pct": 25
       },
       {
         "ticker": "OR.PA",
         "action": "HOLD",
         "confidence": 0.5,
-        "reason": "No clear signal (RSI14 92.44)",
+        "reason": "No clear signal (RSI14 90.96)",
         "max_position_pct": 25
       },
       {
         "ticker": "BNP.PA",
         "action": "HOLD",
         "confidence": 0.5,
-        "reason": "No clear signal (RSI14 64.34)",
+        "reason": "No clear signal (RSI14 62.94)",
         "max_position_pct": 25
       },
       {
         "ticker": "SAN.PA",
         "action": "HOLD",
         "confidence": 0.5,
-        "reason": "No clear signal (RSI14 81.95)",
+        "reason": "No clear signal (RSI14 81.49)",
         "max_position_pct": 25
       },
       {
         "ticker": "SU.PA",
         "action": "HOLD",
         "confidence": 0.5,
-        "reason": "No clear signal (RSI14 53.39)",
+        "reason": "No clear signal (RSI14 53.21)",
         "max_position_pct": 25
       }
     ]
   },
   "prices": {
     "CAC.PA": {
-      "last": 82.42,
-      "ret1d": -0.399,
-      "rsi14": 78.9
+      "last": 82.39,
+      "ret1d": -0.435,
+      "rsi14": 78.58
     },
     "MC.PA": {
-      "last": 393.95,
-      "ret1d": -0.48,
-      "rsi14": 65.41
+      "last": 391.8,
+      "ret1d": -1.023,
+      "rsi14": 63.0
     },
     "TTE.PA": {
-      "last": 80.21,
-      "ret1d": -0.841,
-      "rsi14": 59.94
+      "last": 80.52,
+      "ret1d": -0.457,
+      "rsi14": 61.83
     },
     "AIR.PA": {
-      "last": 202.4,
-      "ret1d": 0.347,
-      "rsi14": 63.34
+      "last": 202.2,
+      "ret1d": 0.248,
+      "rsi14": 63.18
     },
     "OR.PA": {
-      "last": 463.65,
-      "ret1d": -0.172,
-      "rsi14": 92.44
+      "last": 463.1,
+      "ret1d": -0.291,
+      "rsi14": 90.96
     },
     "BNP.PA": {
-      "last": 94.19,
-      "ret1d": -0.633,
-      "rsi14": 64.34
+      "last": 93.83,
+      "ret1d": -1.013,
+      "rsi14": 62.94
     },
     "SAN.PA": {
-      "last": 98.27,
-      "ret1d": -0.627,
-      "rsi14": 81.95
+      "last": 98.15,
+      "ret1d": -0.748,
+      "rsi14": 81.49
     },
     "SU.PA": {
-      "last": 230.95,
-      "ret1d": 0.457,
-      "rsi14": 53.39
+      "last": 230.7,
+      "ret1d": 0.348,
+      "rsi14": 53.21
     }
   }
 }
