@@ -5,29 +5,29 @@
     "SAN.PA": {
       "shares": 31.537,
       "avg_price": 73.96,
-      "last_price": 98.11,
-      "market_value": 3094.1,
-      "pnl": 761.62,
+      "last_price": 97.56,
+      "market_value": 3076.75,
+      "pnl": 744.27,
       "opened": "2026-10-22T14:17:41Z"
     },
     "OR.PA": {
       "shares": 4.728,
       "avg_price": 451.7,
-      "last_price": 457.05,
-      "market_value": 2160.93,
-      "pnl": 25.29,
+      "last_price": 455.25,
+      "market_value": 2152.42,
+      "pnl": 16.78,
       "opened": "2026-12-02T09:17:53Z"
     },
     "AIR.PA": {
       "shares": 9.767,
       "avg_price": 202.65,
-      "last_price": 198.28,
-      "market_value": 1936.6,
-      "pnl": -42.68,
+      "last_price": 194.92,
+      "market_value": 1903.78,
+      "pnl": -75.5,
       "opened": "2026-12-14T09:17:43Z"
     }
   },
-  "equity": 10250.27,
+  "equity": 10191.59,
   "trades": [
     {
       "timestamp": "2026-09-25T07:30:57Z",
@@ -1461,114 +1461,119 @@
       "timestamp": "2026-12-16T13:17:41Z",
       "equity": 10250.27,
       "cash": 3058.64
+    },
+    {
+      "timestamp": "2026-12-16T15:18:04Z",
+      "equity": 10191.59,
+      "cash": 3058.64
     }
   ],
-  "updated": "2026-12-16T13:17:41Z",
+  "updated": "2026-12-16T15:18:04Z",
   "market_source": "yfinance",
   "decision_engine": "gemini-4-hydrogen",
   "last_decisions": {
-    "timestamp": "2026-12-16T13:17:41Z",
-    "strategy": "Maintain defensive posture by holding existing profitable and trend-supported positions (SAN.PA, OR.PA, AIR.PA) while preserving €3058.64 cash during broad market weakness.",
-    "risk_check": "Current positions are well-diversified with individual allocations around 19-30% and cash buffer near 30%; no new entries are taken until daily momentum and MA20 breakouts confirm uptrends, avoiding oversized single-ticker risk above 25%.",
+    "timestamp": "2026-12-16T15:18:04Z",
+    "strategy": "Defensive hold stance amid broad market weakness across CAC40 tickers, preserving cash while retaining existing positions above key trend supports.",
+    "risk_check": "Cash buffer stands at 30% of equity with no new buys into bearish momentum; note SAN.PA has grown above the 25% allocation threshold due to unrealized gains and should be monitored closely.",
     "decisions": [
       {
         "ticker": "CAC.PA",
         "action": "HOLD",
-        "confidence": 0.78,
-        "reason": "RSI14 at 46.87 indicates a range-bound market below the 20-day moving average with negative short-term momentum, warranting staying flat.",
-        "max_position_pct": 25
+        "confidence": 0.85,
+        "reason": "Price is below MA20 with negative daily return and RSI14 at 43.46, so stay flat in cash.",
+        "max_position_pct": 0
       },
       {
         "ticker": "MC.PA",
         "action": "HOLD",
         "confidence": 0.9,
-        "reason": "Strong downtrend with RSI14 at 24.65, negative daily return, and price well below all moving averages; no position is held so stay flat.",
-        "max_position_pct": 25
+        "reason": "Strong downtrend with price well below all moving averages and RSI14 at 23.25; avoid catching a falling knife.",
+        "max_position_pct": 0
       },
       {
         "ticker": "TTE.PA",
         "action": "HOLD",
         "confidence": 0.85,
-        "reason": "Strong downtrend with RSI14 at 33.90 and price below the 20-day, 50-day, and 200-day moving averages; remain on the sidelines.",
-        "max_position_pct": 25
+        "reason": "Bearish trend below MA20 and MA50 with RSI14 at 34.06 and negative daily return, so remain flat.",
+        "max_position_pct": 0
       },
       {
         "ticker": "AIR.PA",
         "action": "HOLD",
-        "confidence": 0.72,
-        "reason": "Despite a negative daily return, price remains above the 20-day, 50-day, and 200-day moving averages with RSI14 at 56.01, supporting holding the existing position.",
-        "max_position_pct": 22
+        "confidence": 0.7,
+        "reason": "RSI14 at 51.34 sits in neutral range near MA20 and MA50 while holding above MA200, warranting holding the existing position.",
+        "max_position_pct": 20
       },
       {
         "ticker": "OR.PA",
         "action": "HOLD",
         "confidence": 0.8,
-        "reason": "Existing position remains in a solid medium-term uptrend above all major moving averages with RSI14 at 64.13 despite a minor daily pullback.",
-        "max_position_pct": 24
+        "reason": "Existing position remains above MA20, MA50, and MA200 with healthy RSI14 at 61.5 despite a minor daily pullback.",
+        "max_position_pct": 25
       },
       {
         "ticker": "BNP.PA",
         "action": "HOLD",
-        "confidence": 0.76,
-        "reason": "RSI14 at 45.99 is in neutral range territory while price trades below its 20-day, 50-day, and 200-day moving averages with negative daily return.",
-        "max_position_pct": 25
+        "confidence": 0.8,
+        "reason": "Price trades below MA20, MA50, and MA200 with negative daily return and RSI14 at 45.01, offering no buy signal.",
+        "max_position_pct": 0
       },
       {
         "ticker": "SAN.PA",
         "action": "HOLD",
         "confidence": 0.75,
-        "reason": "Held position sits in neutral RSI14 range at 46.46 while maintaining strong support above the 20-day, 50-day, and 200-day moving averages.",
+        "reason": "Although RSI14 dipped to 44.07 on a slight pullback, price remains above MA20, MA50, and MA200 with strong monthly gains.",
         "max_position_pct": 25
       },
       {
         "ticker": "SU.PA",
         "action": "HOLD",
-        "confidence": 0.74,
-        "reason": "RSI14 at 54.73 is in neutral range and price remains below the 20-day, 50-day, and 200-day moving averages, offering no confirmed uptrend entry.",
-        "max_position_pct": 25
+        "confidence": 0.75,
+        "reason": "Neutral RSI14 at 53.77 with price below MA20 and negative daily return does not meet uptrend entry criteria.",
+        "max_position_pct": 0
       }
     ]
   },
   "prices": {
     "CAC.PA": {
-      "last": 79.63,
-      "ret1d": -0.847,
-      "rsi14": 46.87
+      "last": 79.08,
+      "ret1d": -1.532,
+      "rsi14": 43.46
     },
     "MC.PA": {
-      "last": 363.5,
-      "ret1d": -1.863,
-      "rsi14": 24.65
+      "last": 359.7,
+      "ret1d": -2.889,
+      "rsi14": 23.25
     },
     "TTE.PA": {
-      "last": 73.78,
-      "ret1d": -0.176,
-      "rsi14": 33.9
+      "last": 73.85,
+      "ret1d": -0.081,
+      "rsi14": 34.06
     },
     "AIR.PA": {
-      "last": 198.28,
-      "ret1d": -0.91,
-      "rsi14": 56.01
+      "last": 194.92,
+      "ret1d": -2.589,
+      "rsi14": 51.34
     },
     "OR.PA": {
-      "last": 457.05,
-      "ret1d": -0.889,
-      "rsi14": 64.13
+      "last": 455.25,
+      "ret1d": -1.279,
+      "rsi14": 61.5
     },
     "BNP.PA": {
-      "last": 89.54,
-      "ret1d": -0.666,
-      "rsi14": 45.99
+      "last": 89.24,
+      "ret1d": -0.998,
+      "rsi14": 45.01
     },
     "SAN.PA": {
-      "last": 98.11,
-      "ret1d": -0.618,
-      "rsi14": 46.46
+      "last": 97.56,
+      "ret1d": -1.175,
+      "rsi14": 44.07
     },
     "SU.PA": {
-      "last": 223.1,
-      "ret1d": 0.135,
-      "rsi14": 54.73
+      "last": 222.3,
+      "ret1d": -0.224,
+      "rsi14": 53.77
     }
   }
 }
