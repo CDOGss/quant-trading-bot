@@ -5,25 +5,25 @@
     "AIR.PA": {
       "shares": 9.767,
       "avg_price": 202.65,
-      "last_price": 209.5,
-      "market_value": 2046.19,
-      "pnl": 66.9,
+      "last_price": 208.85,
+      "market_value": 2039.84,
+      "pnl": 60.56,
       "opened": "2026-12-14T09:17:43Z"
     },
     "SU.PA": {
       "shares": 6.657,
       "avg_price": 227.4,
-      "last_price": 238.3,
-      "market_value": 1586.36,
-      "pnl": 72.56,
+      "last_price": 238.0,
+      "market_value": 1584.37,
+      "pnl": 70.56,
       "opened": "2026-12-17T09:18:00Z"
     },
     "CAC.PA": {
       "shares": 25.101,
       "avg_price": 82.06,
-      "last_price": 82.97,
-      "market_value": 2082.63,
-      "pnl": 22.84,
+      "last_price": 82.93,
+      "market_value": 2081.63,
+      "pnl": 21.84,
       "opened": "2026-12-22T09:17:53Z"
     },
     "BNP.PA": {
@@ -43,7 +43,7 @@
       "opened": "2026-12-24T09:17:57Z"
     }
   },
-  "equity": 10383.83,
+  "equity": 10374.49,
   "trades": [
     {
       "timestamp": "2026-09-25T07:30:57Z",
@@ -1689,13 +1689,18 @@
       "timestamp": "2026-12-29T09:17:58Z",
       "equity": 10383.83,
       "cash": 508.64
+    },
+    {
+      "timestamp": "2026-12-29T11:17:43Z",
+      "equity": 10374.49,
+      "cash": 508.64
     }
   ],
-  "updated": "2026-12-29T09:17:58Z",
+  "updated": "2026-12-29T11:17:43Z",
   "market_source": "yfinance",
   "decision_engine": "rules (gemini error)",
   "last_decisions": {
-    "timestamp": "2026-12-29T09:17:58Z",
+    "timestamp": "2026-12-29T11:17:43Z",
     "strategy": "Rule-based trend following (RSI14 + MA20)",
     "risk_check": "Max 25% of equity per position",
     "decisions": [
@@ -1703,35 +1708,35 @@
         "ticker": "CAC.PA",
         "action": "HOLD",
         "confidence": 0.5,
-        "reason": "No clear signal (RSI14 53.43)",
+        "reason": "No clear signal (RSI14 52.94)",
         "max_position_pct": 25
       },
       {
         "ticker": "MC.PA",
         "action": "HOLD",
         "confidence": 0.5,
-        "reason": "No clear signal (RSI14 35.42)",
+        "reason": "No clear signal (RSI14 33.97)",
         "max_position_pct": 25
       },
       {
         "ticker": "TTE.PA",
         "action": "HOLD",
         "confidence": 0.5,
-        "reason": "No clear signal (RSI14 48.47)",
+        "reason": "No clear signal (RSI14 49.23)",
         "max_position_pct": 25
       },
       {
         "ticker": "AIR.PA",
         "action": "HOLD",
         "confidence": 0.5,
-        "reason": "No clear signal (RSI14 71.57)",
+        "reason": "No clear signal (RSI14 70.16)",
         "max_position_pct": 25
       },
       {
         "ticker": "OR.PA",
         "action": "HOLD",
         "confidence": 0.5,
-        "reason": "No clear signal (RSI14 36.0)",
+        "reason": "No clear signal (RSI14 35.77)",
         "max_position_pct": 25
       },
       {
@@ -1752,36 +1757,36 @@
         "ticker": "SU.PA",
         "action": "HOLD",
         "confidence": 0.5,
-        "reason": "No clear signal (RSI14 68.15)",
+        "reason": "No clear signal (RSI14 67.84)",
         "max_position_pct": 25
       }
     ]
   },
   "prices": {
     "CAC.PA": {
-      "last": 82.97,
-      "ret1d": 0.704,
-      "rsi14": 53.43
+      "last": 82.93,
+      "ret1d": 0.036,
+      "rsi14": 52.94
     },
     "MC.PA": {
-      "last": 376.2,
-      "ret1d": 0.186,
-      "rsi14": 35.42
+      "last": 374.1,
+      "ret1d": -0.373,
+      "rsi14": 33.97
     },
     "TTE.PA": {
-      "last": 80.03,
-      "ret1d": 0.464,
-      "rsi14": 48.47
+      "last": 80.24,
+      "ret1d": 0.728,
+      "rsi14": 49.23
     },
     "AIR.PA": {
-      "last": 209.5,
-      "ret1d": 0.048,
-      "rsi14": 71.57
+      "last": 208.85,
+      "ret1d": -0.263,
+      "rsi14": 70.16
     },
     "OR.PA": {
-      "last": 451.9,
-      "ret1d": -0.986,
-      "rsi14": 36.0
+      "last": 451.6,
+      "ret1d": -1.052,
+      "rsi14": 35.77
     },
     "BNP.PA": {
       "last": 96.81,
@@ -1794,9 +1799,9 @@
       "rsi14": 58.31
     },
     "SU.PA": {
-      "last": 238.3,
-      "ret1d": 0.57,
-      "rsi14": 68.15
+      "last": 238.0,
+      "ret1d": 0.443,
+      "rsi14": 67.84
     }
   }
 }
