@@ -1757,70 +1757,75 @@
       "timestamp": "2026-12-31T13:17:49Z",
       "equity": 10375.02,
       "cash": 0.06
+    },
+    {
+      "timestamp": "2026-12-31T15:17:44Z",
+      "equity": 10375.02,
+      "cash": 0.06
     }
   ],
-  "updated": "2026-12-31T13:17:49Z",
+  "updated": "2026-12-31T15:17:44Z",
   "market_source": "yfinance",
   "decision_engine": "gemini-4-hydrogen",
   "last_decisions": {
-    "timestamp": "2026-12-31T13:17:49Z",
-    "strategy": "Maintain all six existing positions that exhibit neutral-to-bullish momentum above their 20-day moving averages while staying flat on weakening luxury and consumer names MC.PA and OR.PA.",
-    "risk_check": "Portfolio is nearly fully invested with €0.06 cash and all positions kept within the 25% single-ticker cap; no downtrending holdings require liquidation.",
+    "timestamp": "2026-12-31T15:17:44Z",
+    "strategy": "Stay fully invested across six trending or neutral core holdings while avoiding weak luxury and consumer names MC.PA and OR.PA.",
+    "risk_check": "All six open positions remain under the 25% single-ticker cap (largest ~20.1% in BNP.PA), with €0.06 cash leaving no room for new allocations without exits.",
     "decisions": [
       {
         "ticker": "CAC.PA",
         "action": "HOLD",
         "confidence": 0.78,
-        "reason": "RSI14 at 49.74 signals a neutral range while price remains above MA20, MA50, and MA200, supporting holding the existing position.",
+        "reason": "Price sits above MA20/MA50/MA200 with RSI14 at 49.74 in neutral range, supporting holding the existing ETF position.",
         "max_position_pct": 25
       },
       {
         "ticker": "MC.PA",
         "action": "HOLD",
-        "confidence": 0.85,
-        "reason": "Price is in a clear downtrend below all moving averages with RSI14 at 34.49 and negative daily return, so staying flat is appropriate.",
+        "confidence": 0.9,
+        "reason": "Strong downtrend with price below all key moving averages, negative daily return (-0.89%), and RSI14 at 34.49; stay flat as no position is held.",
         "max_position_pct": 25
       },
       {
         "ticker": "TTE.PA",
         "action": "HOLD",
-        "confidence": 0.82,
-        "reason": "Uptrend momentum is intact with RSI14 at 55.75, price above MA20, and positive daily return, warranting holding the current position.",
+        "confidence": 0.84,
+        "reason": "Price is above MA20/MA50/MA200 with positive daily return (+0.827%) and RSI14 at 55.75; hold existing position as it is already open.",
         "max_position_pct": 25
       },
       {
         "ticker": "AIR.PA",
         "action": "HOLD",
-        "confidence": 0.8,
-        "reason": "Strong medium-term uptrend persists above all moving averages with RSI14 at 66.56 despite a minor daily pullback, justifying holding.",
+        "confidence": 0.82,
+        "reason": "Uptrend remains intact above all moving averages with RSI14 at 66.56 despite a negligible -0.048% daily dip; keep position.",
         "max_position_pct": 25
       },
       {
         "ticker": "OR.PA",
         "action": "HOLD",
-        "confidence": 0.75,
-        "reason": "RSI14 at 43.85 with price below MA20 and negative daily return indicates short-term weakness, so we remain flat.",
+        "confidence": 0.85,
+        "reason": "Price trades below MA20 with negative daily return (-0.221%) and RSI14 at 43.85; remain flat since no position is held.",
         "max_position_pct": 25
       },
       {
         "ticker": "BNP.PA",
         "action": "HOLD",
-        "confidence": 0.79,
-        "reason": "Price trades well above MA20 and MA50 with RSI14 at 65.03, supporting holding the existing position through a mild daily dip.",
+        "confidence": 0.81,
+        "reason": "Bullish trend structure above MA20/MA50/MA200 with RSI14 at 65.03 despite a minor -0.402% pullback; maintain existing holding.",
         "max_position_pct": 25
       },
       {
         "ticker": "SAN.PA",
         "action": "HOLD",
-        "confidence": 0.84,
-        "reason": "Uptrend remains strong above all key moving averages with positive daily return and RSI14 at 69.73, favoring a continued hold.",
+        "confidence": 0.86,
+        "reason": "Strong momentum above all moving averages with RSI14 at 69.73 and positive daily return (+0.219%); keep existing position.",
         "max_position_pct": 25
       },
       {
         "ticker": "SU.PA",
         "action": "HOLD",
-        "confidence": 0.81,
-        "reason": "Positive daily return and RSI14 at 66.14 above MA20 and MA50 support retaining the existing winning position.",
+        "confidence": 0.83,
+        "reason": "Short-term uptrend intact above MA20 and MA50 with RSI14 at 66.14 and positive daily return (+0.084%); hold existing position.",
         "max_position_pct": 25
       }
     ]
